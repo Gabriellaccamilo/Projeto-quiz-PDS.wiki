@@ -1,0 +1,1 @@
+O sistema consiste em uma aplicação web de quiz sobre tecnologia, permitindo o cadastro e login de usuários, além da participação em quizzes com perguntas de múltipla escolha. A arquitetura do sistema será baseada em camadas, separando frontend, backend e banco de dados. Diagramas arquiteturais e UML serão adicionados nas próximas sprints.
