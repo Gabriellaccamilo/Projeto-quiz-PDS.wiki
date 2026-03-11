@@ -29,8 +29,6 @@ Além disso, o desenvolvimento do sistema permite aplicar na prática conceitos 
 
 <img width="1911" height="942" alt="image" src="https://github.com/user-attachments/assets/24510c69-b7ef-4d7e-9a53-9855005c0d53" />
 
-<img width="1916" height="1024" alt="image" src="https://github.com/user-attachments/assets/a7247d3c-3dc6-4897-bb98-5f1ef3049a6c" />
-
 <img width="1905" height="935" alt="image" src="https://github.com/user-attachments/assets/b468b9af-0f07-44f8-885d-510685f56491" />
 
 <img width="1913" height="935" alt="image" src="https://github.com/user-attachments/assets/5bf8e0d8-078e-45b5-ab52-77d68f0b716d" />
