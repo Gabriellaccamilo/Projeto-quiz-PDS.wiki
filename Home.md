@@ -20,3 +20,17 @@ A motivação para o desenvolvimento deste sistema surgiu da necessidade de cria
 O quiz tem como finalidade auxiliar estudantes e interessados na área de tecnologia a testarem e ampliarem seus conhecimentos de forma interativa e dinâmica.
 
 Além disso, o desenvolvimento do sistema permite aplicar na prática conceitos aprendidos durante a disciplina de PDS, como organização de código, separação entre frontend e backend e uso de ferramentas de desenvolvimento.
+
+<img width="1911" height="937" alt="image" src="https://github.com/user-attachments/assets/893bc753-5ba5-414a-b3d0-41c337dc5e7e" />
+
+<img width="1914" height="941" alt="image" src="https://github.com/user-attachments/assets/401ecc70-23af-4a50-91de-ec1f9b3445b8" />
+
+<img width="1915" height="941" alt="image" src="https://github.com/user-attachments/assets/4fb47e13-a6da-4358-9496-9caf6e63a266" />
+
+<img width="1911" height="942" alt="image" src="https://github.com/user-attachments/assets/24510c69-b7ef-4d7e-9a53-9855005c0d53" />
+
+<img width="1916" height="1024" alt="image" src="https://github.com/user-attachments/assets/a7247d3c-3dc6-4897-bb98-5f1ef3049a6c" />
+
+<img width="1905" height="935" alt="image" src="https://github.com/user-attachments/assets/b468b9af-0f07-44f8-885d-510685f56491" />
+
+<img width="1913" height="935" alt="image" src="https://github.com/user-attachments/assets/5bf8e0d8-078e-45b5-ab52-77d68f0b716d" />
