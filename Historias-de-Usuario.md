@@ -8,3 +8,5 @@
 6. Como usuário, eu gostaria de visualizar as opções de resposta.
 7. Como usuário, eu gostaria de selecionar uma alternativa para responder à pergunta.
 8. Como usuário, eu gostaria de saber se minha resposta está correta.
+
+***TODAS AS HISTORIAS FORAM ENTREGUES*** 
