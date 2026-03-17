@@ -20,4 +20,5 @@
 ***Facilidade de Utilização (Experiência do Usuário)***:  A aplicação deve ser acessível para usuários com diferentes níveis de literacia digital. Isso implica em tempos de resposta rápidos e fluxos de navegação curtos, desde a entrada no sistema até a finalização de uma partida de quiz.
 
  ***Acesso via Navegador Web (Portabilidade)***: O software deve ser compatível com os principais navegadores modernos (Chrome, Firefox, Edge, Safari).
-Cadastro e Login de Usuários (Segurança e Persistência):Embora a funcionalidade de cadastro seja um processo direto, o requisito não funcional aqui reside na integridade e persistência dos dados.
+
+***Cadastro e Login de Usuários (Segurança e Persistência)***:Embora a funcionalidade de cadastro seja um processo direto, o requisito não funcional aqui reside na integridade e persistência dos dados.
