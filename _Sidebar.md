@@ -17,8 +17,6 @@
 
 ## Análise e Projeto de software  
 - [Arquitetura ](Arquitetura)
-- [Principios ](Modelagem-BD)
-- [Propriedades ](Arquitetura)
 
 ## Tecnologia e linguagens 
 - [Tecnologia  ](Tecnologia )
