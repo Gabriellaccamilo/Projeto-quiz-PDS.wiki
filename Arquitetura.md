@@ -15,8 +15,21 @@ User Stories: As funcionalidades foram quebradas em histórias de usuário para 
 ***SPRINT 1***
 
 TICKET
-<img width="1339" height="462" alt="Captura de tela 2026-03-17 021812" src="https://github.com/user-attachments/assets/05857877-1bcb-42d1-b370-361916665665" />
+<img width="1334" height="493" alt="Captura de tela 2026-03-17 021741" src="https://github.com/user-attachments/assets/ca5a511b-8e11-4dff-ae50-fe15e3895b48" />
 
 
 GRAFICO 
 <img width="1334" height="493" alt="Captura de tela 2026-03-17 021741" src="https://github.com/user-attachments/assets/f215de7a-f3d2-4943-9ff5-906d8fe79f32" />
+
+
+
+***SPRINT 2***
+
+TICKET 
+<img width="1333" height="94" alt="Captura de tela 2026-03-17 023931" src="https://github.com/user-attachments/assets/7d95b351-40ad-4c6f-b0c5-28a165a62a56" />
+
+GRAFICO 
+
+<img width="1310" height="456" alt="Captura de tela 2026-03-17 024023" src="https://github.com/user-attachments/assets/a97203de-cb4c-4103-85e4-f620b1b3a7d4" />
+
+
