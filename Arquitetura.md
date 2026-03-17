@@ -32,4 +32,24 @@ GRAFICO
 
 <img width="1310" height="456" alt="Captura de tela 2026-03-17 024023" src="https://github.com/user-attachments/assets/a97203de-cb4c-4103-85e4-f620b1b3a7d4" />
 
+***SPRINT 3***
+
+TICKET 
+
+<img width="1344" height="87" alt="Captura de tela 2026-03-17 024357" src="https://github.com/user-attachments/assets/8ede1f1c-7e16-4154-8533-29fce1897fcd" />
+
+
+GRAFICO  
+<img width="1321" height="413" alt="Captura de tela 2026-03-17 024413" src="https://github.com/user-attachments/assets/086fe0ed-417e-4494-9e44-c09b80a524da" />
+
+
+***SPRINT 4***
+
+TICKET 
+
+<img width="1304" height="425" alt="Captura de tela 2026-03-17 024732" src="https://github.com/user-attachments/assets/f13f3f25-b09e-4caf-ad64-7cffa84222c0" />
+
+
+GRAFICO 
+<img width="1323" height="455" alt="Captura de tela 2026-03-17 024709" src="https://github.com/user-attachments/assets/e720367b-7b27-40a2-806f-1cfdccc7aac8" />
 
