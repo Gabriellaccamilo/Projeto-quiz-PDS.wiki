@@ -7,7 +7,7 @@
 ## Requisitos
 - [Histórias de Usuário](Historias-de-Usuario)
 - [Requisitos não-funcionais](Requisitos)
-- [Situação](Situação)
+
 
 
 
