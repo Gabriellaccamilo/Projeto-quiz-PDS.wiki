@@ -13,7 +13,6 @@
 
 ## Gestão do Projeto 
 - [Metodologia ](Arquitetura)
-- [Papeis](Modelagem-BD)
 - [Descrição ](Arquitetura)
 
 ## Análise e Projeto de software  
